@@ -137,14 +137,23 @@ You may check if the server is up and running.
 #check the process
 
 [postgres@girish ~]$ ps -elf | grep -i post | grep -v -e postfix -e grep
+
 0 S postgres 30519 1 0 80 0 - 72571 poll_s 12:29 ? 00:00:00 /usr/local/pgsql/bin/postmaster -D /usr/local/pgsql/data1
+
 1 S postgres 30521 30519 0 80 0 - 72571 ep_pol 12:29 ? 00:00:00 postgres: checkpointer process
+
 1 S postgres 30522 30519 0 80 0 - 72571 ep_pol 12:29 ? 00:00:00 postgres: writer process
+
 1 S postgres 30523 30519 0 80 0 - 72571 ep_pol 12:29 ? 00:00:00 postgres: wal writer process
+
 1 S postgres 30524 30519 0 80 0 - 72648 ep_pol 12:29 ? 00:00:00 postgres: autovacuum launcher process
+
 1 S postgres 30525 30519 0 80 0 - 36321 ep_pol 12:29 ? 00:00:00 postgres: stats collector process
+
 4 S root 30987 30882 0 80 0 - 41532 - 13:01 pts/2 00:00:00 su - postgres
+
 4 S postgres 31000 30987 0 80 0 - 27104 wait 13:02 pts/2 00:00:00 -bash
+
 0 R postgres 31099 31000 0 80 0 - 27565 - 13:07 pts/2 00:00:00 ps -elf
 ---------------------------------------------------------------------------------------------------------------------------------------
 
